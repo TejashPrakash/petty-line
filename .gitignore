@@ -2,4 +2,4 @@ out/
 kit/
 kit.tar.gz
 PROMPT.md
-opencode.log
+opencode*.log

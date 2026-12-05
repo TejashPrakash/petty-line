@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "Your router reboots to install a critical stability update right as you type the final period of an angry email about its reliability.";
+const LINE = "The app that makes you pass a full CAPTCHA proving you are human just to close the settings window.";
 
 function writeText(text: string): string {
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
